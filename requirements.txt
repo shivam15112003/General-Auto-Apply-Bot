@@ -1,0 +1,31 @@
+selenium
+undetected-chromedriver
+python-dotenv
+requests
+numpy
+Pillow
+opencv-python
+pywin32; sys_platform == "win32"
+pyautogui
+pygetwindow; sys_platform == "win32"
+pyperclip
+pytesseract
+rapidocr-onnxruntime
+PyMuPDF
+pypdf
+PyPDF2
+pdfminer.six
+dnspython
+pdfplumber
+python-docx
+reportlab
+google-generativeai
+pydub
+SpeechRecognition
+openai-whisper
+psutil
+google-genai
+websocket-client
+transformers
+tzdata
+playwright>=1.58,<2
