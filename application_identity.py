@@ -4,6 +4,12 @@ import json
 import os
 from pathlib import Path
 
+from workflow_lock import enforce_live_run, install_policy
+
+# 2026-12-28: hard stop for live bot runs; install current rules (see WORKFLOW_LOCK.md).
+enforce_live_run()
+install_policy()
+
 APPLICANT_PATH = Path(__file__).resolve().parent / 'applicant.json'
 DEFAULT_APPLICATION_EMAIL = 'your-email@example.com'
 DEFAULT_GEMINI_EMAIL = 'your-email@example.com'
